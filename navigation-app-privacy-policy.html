@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NavigationMap — политика конфиденциальности</title>
+<style>
+  body { font: 16px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; color: #1a1a1a; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  .date { color: #666; }
+  hr { margin: 40px 0; border: 0; border-top: 1px solid #ddd; }
+</style>
+</head>
+<body>
+<!-- Держать в согласии с текстом в приложении: app/src/main/res/values*/strings.xml (privacy_text, создаётся из tools/i18n/privacy_def.py).
+     Перед публикацией заменить CONTACT_EMAIL на свою почту (ту же, что в Play Console). -->
+
+<h1>Политика конфиденциальности NavigationMap</h1>
+<p class="date">Действует с 12 декабря 2026 г.</p>
+
+<h2>Какие данные обрабатываются</h2>
+<p>Приложение использует местоположение телефона (GPS), чтобы показать вас на карте, вести навигацию к точке или по треку и записывать треки. Записанные и импортированные треки (GPX, KML) и настройки хранятся только в памяти телефона.</p>
+
+<h2>Что передаётся</h2>
+<p>Местоположение и треки никуда не отправляются. В приложении нет регистрации, рекламы, аналитики и сбора статистики использования; разработчик не получает ваше местоположение, треки или другие личные данные. Файл трека покидает телефон, только когда вы сами экспортируете его или нажимаете «Поделиться», — тогда его получает выбранное вами приложение.</p>
+
+<h2>Отчёты о сбоях</h2>
+<p>Если приложение упадёт, анонимный отчёт о сбое отправляется в Firebase Crashlytics (Google): модель телефона, версия Android, версия приложения, место ошибки в коде и случайный идентификатор установки. В нём нет местоположения и треков, он нужен только для исправления ошибок. Отчёты можно отключить в «Настройки → Отправлять отчёты о сбоях». К обработке этих данных в Firebase применяется <a href="https://policies.google.com/privacy">политика конфиденциальности Google</a>.</p>
+
+<h2>Запись в фоне</h2>
+<p>Трек при выключенном экране записывается службой с постоянным уведомлением. Когда запись остановлена, местоположение не используется.</p>
+
+<h2>Резервное копирование</h2>
+<p>Если на телефоне включено резервное копирование Android, треки и настройки могут сохраняться в вашей резервной копии Google и переноситься на новый телефон. Это управляется в настройках системы.</p>
+
+<h2>Карта</h2>
+<p>Данные карты скачивает Google Play при установке приложения — к этому применяется <a href="https://policies.google.com/privacy">политика конфиденциальности Google</a>.</p>
+
+<h2>Удаление данных</h2>
+<p>Треки можно удалить в «Настройки → Удалить все треки». При удалении приложения удаляются все его данные.</p>
+
+<h2>Дети</h2>
+<p>Приложение не предназначено специально для детей и не собирает данные о них.</p>
+
+<h2>Изменения и контакты</h2>
+<p>Если политика изменится, новая версия появится в приложении и на этой странице. Вопросы: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+
+<hr>
+
+<h1>NavigationMap Privacy Policy</h1>
+<p class="date">Effective December 12, 2026</p>
+
+<h2>Data the app uses</h2>
+<p>The app uses your device location (GPS) to show you on the map, navigate to a point or along a track, and record tracks. Recorded and imported tracks (GPX, KML) and settings are stored on your device only.</p>
+
+<h2>What is shared</h2>
+<p>Your location and tracks are never sent anywhere. The app has no sign-in, ads, analytics or usage statistics, and the developer does not receive your location, tracks or other personal data. A track file leaves your device only when you export or share it yourself, and then it goes to the app you choose.</p>
+
+<h2>Crash reports</h2>
+<p>If the app crashes, an anonymous crash report is sent to Firebase Crashlytics (Google): phone model, Android version, app version, where in the code the error happened, and a random installation identifier. It contains no location or tracks and is used only to fix bugs. You can turn crash reports off in Settings → Send crash reports. <a href="https://policies.google.com/privacy">Google’s privacy policy</a> applies to how Firebase processes this data.</p>
+
+<h2>Background recording</h2>
+<p>Recording with the screen off runs as a service with a persistent notification. When recording is stopped, location is not used.</p>
+
+<h2>Backup</h2>
+<p>If Android backup is turned on, tracks and settings may be saved to your Google backup and moved to a new phone. You control this in system settings.</p>
+
+<h2>Map data</h2>
+<p>Map data is downloaded by Google Play when the app is installed; <a href="https://policies.google.com/privacy">Google's privacy policy</a> applies to that.</p>
+
+<h2>Deleting data</h2>
+<p>Delete tracks in Settings → Delete all tracks. Uninstalling the app deletes all its data.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and does not collect data about them.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will appear in the app and on this page. Questions: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+
+<p style="margin-top:40px;color:#666">Map data © OpenStreetMap contributors (ODbL). Elevation: Copernicus DEM GLO-30.</p>
+</body>
+</html>
